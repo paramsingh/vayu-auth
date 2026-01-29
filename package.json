@@ -1,0 +1,34 @@
+{
+  "name": "vayu-auth",
+  "version": "0.1.0",
+  "description": "Token-based authentication utilities for React Native / Expo apps",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "scripts": {
+    "build": "tsc",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": [
+    "react-native",
+    "expo",
+    "authentication",
+    "jwt",
+    "token"
+  ],
+  "author": "Param Singh",
+  "license": "MIT",
+  "peerDependencies": {
+    "react": ">=18.0.0",
+    "react-native": ">=0.70.0",
+    "vayu-storage": ">=0.1.0"
+  },
+  "devDependencies": {
+    "@types/react": "^18.0.0",
+    "@types/react-native": "^0.72.0",
+    "typescript": "^5.0.0"
+  },
+  "files": [
+    "dist",
+    "README.md"
+  ]
+}
